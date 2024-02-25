@@ -1,9 +1,18 @@
-Prompt: _Create markdown table that shows the top ten C# best practices with good and bad examples_
+# Gemini vs. Copilot vs. ChatGPT 3.5
+
+## 2024-02-25
+
+### Prompt: _Create markdown table that shows the top ten C# best practices with good and bad examples_
+
+
+
 
 ### Formatting
 
 Winner: Copilot - it formatted the markdown so that it could be copied and pasted.
+
 Loser: Gemini - looks great on the Gemini screen, but I had to modify the markdown by hand. [maybe I just don't know the write prompt]
+
 
 ### Content
 All of the AI made reasonable attempts at best practices.
